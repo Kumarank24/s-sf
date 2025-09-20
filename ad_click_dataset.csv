@@ -1,0 +1,51 @@
+Timestamp,UserID,IPAddress,Device,Browser,Referrer,Country,City,ClickCount,Label
+2025-09-13 02:54:24,user_2371,51.233.56.81,Desktop,Opera,other,Palau,Evansview,5,Genuine
+2025-08-27 07:05:56,user_6860,2.126.82.174,Tablet,Chrome,direct,Pitcairn Islands,East Lori,4,Genuine
+2025-08-28 04:02:09,user_8851,173.196.239.55,Desktop,Firefox,twitter.com,Lebanon,Lake Harold,9,Genuine
+2025-08-21 15:32:56,user_2068,94.199.200.19,Desktop,Opera,linkedin.com,Saint Martin,Burchbury,20,Genuine
+2025-09-19 07:24:23,user_2405,23.30.144.140,Desktop,Chrome,facebook.com,South Africa,Robertside,7,Genuine
+2025-08-26 08:11:22,user_9359,136.106.3.192,Mobile,Edge,twitter.com,South Africa,New Phillip,13,Genuine
+2025-08-27 22:40:42,user_6021,25.232.182.225,Desktop,Safari,linkedin.com,Gabon,Lake Melvin,19,Genuine
+2025-09-02 19:14:20,user_5596,80.43.79.200,Desktop,Firefox,instagram.com,Rwanda,Lake Michaelfort,5,Genuine
+2025-09-12 18:29:39,user_2678,38.68.28.23,Tablet,Opera,facebook.com,Reunion,East Matthew,18,Fraudulent
+2025-09-05 15:00:35,user_9306,92.198.19.229,Tablet,Chrome,facebook.com,Samoa,Jacksontown,16,Genuine
+2025-09-16 03:16:31,user_9249,42.23.248.153,Mobile,Edge,other,Angola,Bowmanstad,16,Fraudulent
+2025-09-17 10:30:32,user_6185,165.253.78.5,Mobile,Edge,google.com,Albania,Teresaton,11,Genuine
+2025-09-12 05:32:08,user_7674,183.211.37.170,Mobile,Edge,instagram.com,Lithuania,Lake Michael,16,Fraudulent
+2025-09-15 16:25:46,user_7849,31.205.115.49,Mobile,Edge,other,Macedonia,Port Tara,10,Fraudulent
+2025-08-22 13:39:48,user_9710,116.57.128.98,Mobile,Edge,instagram.com,Sierra Leone,Howardhaven,3,Genuine
+2025-08-25 02:17:07,user_9210,110.59.57.36,Desktop,Opera,direct,Cambodia,Gomezfurt,3,Fraudulent
+2025-09-02 02:04:13,user_7978,80.194.201.95,Desktop,Chrome,google.com,Belgium,Aaronchester,20,Genuine
+2025-09-04 19:05:48,user_8315,181.44.196.110,Desktop,Firefox,twitter.com,Bermuda,East Theresa,20,Genuine
+2025-09-14 06:18:09,user_7903,214.149.25.9,Desktop,Safari,direct,Equatorial Guinea,South Reneehaven,6,Fraudulent
+2025-08-23 20:10:58,user_5932,159.172.33.80,Desktop,Firefox,linkedin.com,Canada,Lake Donaldview,5,Fraudulent
+2025-09-07 09:50:40,user_3890,54.108.161.6,Desktop,Chrome,facebook.com,San Marino,East Scott,18,Genuine
+2025-09-11 11:09:36,user_6249,106.94.80.67,Mobile,Chrome,twitter.com,Dominica,Roberthaven,19,Fraudulent
+2025-08-22 08:24:57,user_5900,129.245.167.207,Mobile,Opera,instagram.com,Panama,Nicholsfurt,17,Genuine
+2025-09-10 00:28:00,user_7093,151.49.67.33,Desktop,Safari,direct,Wallis and Futuna,Barryfort,8,Fraudulent
+2025-09-14 15:09:09,user_6680,200.164.221.47,Tablet,Firefox,other,Hong Kong,East Corey,10,Genuine
+2025-09-15 13:01:06,user_4266,92.208.131.168,Mobile,Chrome,linkedin.com,France,East Jessicaberg,5,Genuine
+2025-08-26 08:43:48,user_8906,133.98.31.213,Tablet,Chrome,twitter.com,Reunion,Jamieville,10,Genuine
+2025-08-31 12:46:58,user_2511,112.101.79.43,Desktop,Chrome,other,Cameroon,Clayfort,20,Fraudulent
+2025-09-10 16:03:29,user_4249,14.74.180.16,Tablet,Opera,twitter.com,Netherlands,West Jeremyburgh,10,Genuine
+2025-09-09 17:33:05,user_9782,32.191.47.27,Mobile,Opera,twitter.com,Sao Tome and Principe,Charlesmouth,15,Fraudulent
+2025-08-30 23:24:20,user_2365,93.45.20.214,Mobile,Edge,other,Turkmenistan,South Teresatown,11,Genuine
+2025-09-12 08:31:04,user_7573,202.103.183.241,Tablet,Firefox,direct,Bosnia and Herzegovina,Lake Prestonville,15,Genuine
+2025-09-14 02:50:04,user_8836,49.11.209.78,Mobile,Chrome,instagram.com,Monaco,Elizabethstad,16,Fraudulent
+2025-09-14 19:08:00,user_3898,55.200.169.30,Desktop,Firefox,direct,Saint Pierre and Miquelon,Hoodborough,14,Genuine
+2025-09-08 15:21:23,user_9151,76.127.207.71,Mobile,Safari,instagram.com,Morocco,Lake Edwardmouth,7,Genuine
+2025-08-27 13:54:47,user_3532,116.16.238.231,Desktop,Opera,linkedin.com,Palau,New Edgar,3,Genuine
+2025-08-24 20:37:49,user_2206,125.160.78.230,Mobile,Firefox,linkedin.com,Bangladesh,Pughville,13,Fraudulent
+2025-09-15 21:38:48,user_1796,73.110.98.177,Mobile,Firefox,google.com,Marshall Islands,West Shelley,9,Genuine
+2025-09-14 06:49:56,user_3741,73.109.28.182,Mobile,Edge,facebook.com,Cayman Islands,North Eric,16,Genuine
+2025-09-04 17:19:17,user_7235,112.184.172.125,Mobile,Chrome,facebook.com,Anguilla,Lake Robertfort,3,Fraudulent
+2025-09-03 08:16:26,user_6161,166.100.129.183,Tablet,Firefox,instagram.com,Anguilla,East Joshuashire,1,Fraudulent
+2025-09-07 06:53:43,user_2339,61.42.219.145,Mobile,Chrome,linkedin.com,Yemen,Martinezberg,4,Genuine
+2025-08-29 14:17:12,user_4585,44.244.253.139,Tablet,Firefox,direct,Holy See (Vatican City State),Brownborough,3,Genuine
+2025-09-05 08:28:17,user_6691,134.86.145.34,Mobile,Safari,direct,Denmark,Brianside,13,Fraudulent
+2025-09-07 14:58:16,user_4792,212.68.213.157,Tablet,Firefox,instagram.com,Guatemala,Jonesview,2,Genuine
+2025-08-23 20:08:03,user_3405,42.166.223.120,Mobile,Firefox,other,Tonga,South Brycetown,19,Fraudulent
+2025-09-08 12:44:24,user_2270,192.77.10.54,Tablet,Safari,facebook.com,Korea,West Robertfort,14,Genuine
+2025-09-11 11:39:47,user_8172,45.80.228.88,Desktop,Edge,direct,Bulgaria,West Marcus,16,Fraudulent
+2025-09-10 13:34:59,user_3849,220.32.4.102,Mobile,Opera,twitter.com,Bolivia,Thomasfurt,17,Fraudulent
+2025-08-28 18:39:27,user_6276,169.62.194.221,Desktop,Opera,google.com,Russian Federation,East Matthewmouth,11,Fraudulent
